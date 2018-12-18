@@ -15,6 +15,8 @@ deployments/
       - staging.yaml
       - prod.yaml
 """
+import utils.transport
+import utils.session
 import itertools
 import subprocess
 from hubploy import gitutils
